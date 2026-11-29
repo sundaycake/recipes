@@ -40,12 +40,22 @@ For batter:
 - 3/4 cup milk
 - 1/3 cup butter
 
+### Chewy Oat Streusel Topping
+- ¼ cup (22 g) rolled oats
+- 1 Tbsp all-purpose flour
+- 1 Tbsp packed brown sugar
+- 1 Tbsp butter, melted
+- ¼ tsp ground cinnamon
+
 ## Instructions
 
 ### Make the Cherry Filling:
 1. Preheat the oven to 350 degrees F.
-2. In a pan, add all ingredients for Cherry filling. Mix well and cook for 5 minutes until cherries are pulpy, then remove from heat and cool.
+2. In a pan, add all ingredients for cherry filling. Mix well and cook for 5 minutes until cherries are pulpy, then remove from heat and cool.
 
+### Make the Oat Streusel
+1. Mix together flour, brown sugar, oats, cinnamon, and melted butter
+   
 ### Make Batter: 
 1. In a bowl, mix flour, salt, sugar, milk, and baking powder until smooth.
 2. Pour butter and melt into a cast iron pan.
@@ -55,6 +65,7 @@ For batter:
 1. Bake for 35-40 minutes until edges pull away from the pan. Let cool slightly before serving. 
 
 ## Notes
+- If using frozen cherries, add more cornstarch because frozen cherries release more water
 
 ## Tips
 
