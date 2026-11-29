@@ -31,7 +31,7 @@ For Cherry Filling:
 - 1 tablespoon cornstarch
 - 1 tablespoon lemon juice
 - 1/8 teaspoon salt
-- 
+  
 For batter:
 - 1 1/4 cup flour
 - 1/3 cup sugar
@@ -63,5 +63,3 @@ For batter:
 ## Adaptation
 
 ## Revision History
-- 2021-03-18  Initial recipe
-- 2022-02-23  Modified
