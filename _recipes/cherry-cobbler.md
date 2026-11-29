@@ -61,7 +61,7 @@ Chewy Oat Streusel Topping (optional):
 2. Pour butter and melt into a cast iron pan.
 3. Pour the batter on the bottom and slightly mix with the butter, then add the cherry mixture. Roughly mix the cherry and batter
 4. Add the oat streusel on top.
-5. 1. Bake for 35-40 minutes until edges pull away from the pan. Let cool slightly before serving. 
+5. Bake for 35-40 minutes until edges pull away from the pan. Let cool slightly before serving. 
 
 ## Notes
 - If using frozen cherries, add more cornstarch because frozen cherries release more water
