@@ -32,6 +32,7 @@ Notes: 1:3 beans to water
 ## Ingredients
 
 ### For soaking
+- 2 cups (400 g) pinto beans, dried
 - 8 cups water
 - 1 tbsp salt
 - 1/2 tsp baking soda
@@ -58,7 +59,7 @@ Notes: 1:4 beans to water ratio
 ## Ingredients
 
 ### For cooking
-- 2 cups (400 g) pinto beans, soaked
+- 2 cups (400 g) pinto beans, dried
 - 8 cups water
 - 1 tsp salt
 - 1 tsp oil (reduces foaming)
