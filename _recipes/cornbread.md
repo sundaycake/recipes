@@ -3,7 +3,7 @@ recipe: Cornbread
 description: You can't go wrong with 3500 reviews on Allrecipes!
 image: 
 
-category: Side Dish
+category: Side dish
 tags: 
   - baking
 
