@@ -3,7 +3,7 @@ recipe: Mung Bean Jelly Noodles
 description: Liang Fen / Lü Dòu Fěn
 image: 
 
-category: Side Dish
+category: Side dish
 tags: 
 
 yield: 
