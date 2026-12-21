@@ -3,7 +3,7 @@ recipe: Sauerkraut
 description: 
 image: 
 
-category: Side Dish
+category: Side dish
 tags: 
 
 yield: 
