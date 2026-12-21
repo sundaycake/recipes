@@ -3,7 +3,7 @@ recipe: Baked potatoes
 description: Microwaved then air fried
 image: 
 
-category: Side Dish
+category: Side dish
 tags: 
   - Air Fryer
 
