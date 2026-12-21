@@ -3,7 +3,7 @@ recipe: Classic Chili
 description: Traditional ground beef chili recipe
 image: 
 
-category: Main Dish
+category: Main dish
 tags: 
 
 yield: 6 servings
