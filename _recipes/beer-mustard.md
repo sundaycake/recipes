@@ -3,7 +3,7 @@ recipe: Beer Mustard
 description: 
 image: 
 
-category: Side Dish
+category: Condiment
 tags: 
 
 yield: 3 cups
