@@ -4,7 +4,8 @@ description:
 image: 
 
 category: Side dish
-tags: Instant Pot
+tags: 
+  - Instant Pot
 
 yield: 6 cups beans
 default_scale: 1
