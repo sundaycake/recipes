@@ -3,7 +3,7 @@ recipe: Kimchi
 description: 
 image: 
 
-category: Side Dish
+category: Side dish
 tags: ferment
 
 yield: 8 pounds of kimchi
