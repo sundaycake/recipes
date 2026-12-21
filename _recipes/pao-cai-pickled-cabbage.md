@@ -3,7 +3,7 @@ recipe: Pao cai (Pickled cabbage)
 description: Pao cai (pickled cabbage) / 泡菜 pàocài)
 image: 
 
-category: Side Dish
+category: Side dish
 tags: 
   - ferment
 
