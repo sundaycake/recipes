@@ -1,9 +1,9 @@
 ---
-recipe: Mung Bean Paste
+recipe: Mung Bean Mash/Paste
 description: (Dau Xanh Danh) / Sweet or savory
 image: 
 
-category: Side Dish
+category: Side dish
 tags: 
   - instant pot
 
