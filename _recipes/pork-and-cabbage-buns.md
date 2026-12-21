@@ -3,7 +3,7 @@ recipe: Pork and Cabbage Buns (Baozi)
 description: Steamed, fluffly buns
 image: 
 
-category: Main Dish
+category: Main dish
 tags: 
   - savory
   - steamed
