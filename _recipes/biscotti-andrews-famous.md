@@ -80,12 +80,13 @@ source_url: https://www.allrecipes.com/recipe/260575/chef-johns-almond-biscotti/
 
 ## Adaptation
 
-- Sugar reduced from 1 cup to 7/8 cup
+- Sugar reduced from 7/8 cup to 3/4 cup
 
 ## Revision History
 
 - 2022-07-20 - Initial version
 - 2022-12-29 - Andrew update
 - 2023-06-21 - Andrew update
+- 2026-12-30 - Reduce sugar to 3/4 cup
 - 2025-11-15 - Andrew update
 - 2026-05-01 - Andrew update
