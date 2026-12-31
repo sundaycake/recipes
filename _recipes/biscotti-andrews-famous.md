@@ -35,7 +35,7 @@ source_url: https://www.allrecipes.com/recipe/260575/chef-johns-almond-biscotti/
 
 ### Cream Ingredients
 - 3 Tbsp butter, softened
-- 7/8 cup sugar
+- 2/3 cup sugar
 - 1 Tbsp olive oil
 - 2 eggs
 - 1/4 tsp vanilla extract
